@@ -24,7 +24,7 @@ pip install pygame
 
 ## الكلمات اللي بتضيفها
 
-**2773 عنصراً عربياً** (الدوال: 978، الثوابت: 1795).
+**2769 عنصراً عربياً** (الدوال: 974، الثوابت: 1795).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -903,10 +903,6 @@ pip install pygame
 | `بايغيم_يكسامبليس_ريترو_سكالينج_جديد_كانفاس` | `pygame.examples.retro_scaling.new_canvas` | دالة |
 | `بايغيم_يكسامبليس_ريترو_سكالينج_مين` | `pygame.examples.retro_scaling.main` | دالة |
 | `بايغيم_يكسامبليس_ريسيزينج_جديد_مين` | `pygame.examples.resizing_new.main` | دالة |
-| `بايغيم_يكسامبليس_ساوند_اري_ديموس_ساوند_فروم_بوس` | `pygame.examples.sound_array_demos.sound_from_pos` | دالة |
-| `بايغيم_يكسامبليس_ساوند_اري_ديموس_سلو_دون_ساوند` | `pygame.examples.sound_array_demos.slow_down_sound` | دالة |
-| `بايغيم_يكسامبليس_ساوند_اري_ديموس_ماك_يتشو` | `pygame.examples.sound_array_demos.make_echo` | دالة |
-| `بايغيم_يكسامبليس_ساوند_اري_ديموس_مين` | `pygame.examples.sound_array_demos.main` | دالة |
 | `بايغيم_يكسامبليس_ساوند_مين` | `pygame.examples.sound.main` | دالة |
 | `بايغيم_يكسامبليس_سبريت_تيكستور_حمّل_يمج` | `pygame.examples.sprite_texture.load_img` | دالة |
 | `بايغيم_يكسامبليس_سبريت_تيكستور_مين` | `pygame.examples.sprite_texture.main` | دالة |
